@@ -77,3 +77,6 @@ After rebuilding the model, copy `assets/colors/robot_burnt.glb` to `assets/robo
 - Sev reviews by looking: after visual changes, capture preview PNGs (preview mode, see
   `docs/ARCHITECTURE.md`) and show them.
 - Keep Rusty's spoken lines short and in first person.
+- When Sev asks to run/start Rusty, just run him (restart if already running). Don't explain how to
+  start him; Sev knows. If he can't be run from here (e.g. a cloud session without Sev's PC attached),
+  say so in one line.
